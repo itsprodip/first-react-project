@@ -1,31 +1,37 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
+
 
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
       <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-     
-      </div>
-      
+      <h2>I am new here</h2>
+      <Person></Person>
+      <Friends></Friends>
     </>
   )
 }
+ 
+function Person(){
+  const age=26;
+  return (
+    <div>
+      <h3>Name: Prodip</h3>
+    <h4>Age: {age}</h4>
+    </div>
+    
+  )
+}
+function Friends(){
+  return(
+    <div>
+      <h3>A</h3>
+      <h3>B</h3>
+      <h3>C</h3>
+      <h3>D</h3>
 
+    </div>
+  )
+}
 export default App
